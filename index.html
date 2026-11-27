@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pharmacy Pro - برنامج إدارة الصيدلية</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:#17332f;background:#f5faf9;line-height:1.7}
+header{background:linear-gradient(135deg,#0b7a6b,#16a394);color:#fff;text-align:center;padding:72px 20px}
+h1{margin:0 0 12px;font-size:2.4rem}header p{max-width:640px;margin:0 auto 24px;font-size:1.15rem}
+.btn{display:inline-block;background:#fff;color:#0b7a6b;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:bold}
+section{max-width:1000px;margin:0 auto;padding:48px 20px}h2{text-align:center;color:#0b7a6b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 2px 8px #0001}.card h3{margin-top:0}
+.soon li{margin:6px 0}code{background:#e3f1ef;padding:2px 8px;border-radius:4px;direction:ltr;display:inline-block}
+footer{text-align:center;padding:24px;color:#567}
+</style></head><body>
+<header><h1>Pharmacy Pro</h1><p>برنامج ديسكتوب عربي لإدارة الصيدلية. بيشتغل أوفلاين وبياناتك على جهازك.</p><a class="btn" href="app.html">افتح البرنامج الآن (admin / admin)</a> <a class="btn" href="egyptian-drugs.csv" download>تحميل قاعدة الأدوية المصرية CSV</a> <a class="btn" href="#start">خطوات التشغيل</a></header>
+<section><h2>المميزات</h2><div class="grid">
+<div class="card"><h3>نقطة البيع</h3><p>بحث بالباركود أو الاسم، خصم، دفع كاش أو كارت أو محفظة، بيع آجل، وطباعة الفاتورة.</p></div>
+<div class="card"><h3>المخزون والصلاحية</h3><p>تشغيلات بتاريخ صلاحية، الأقرب انتهاءً يتباع الأول (FEFO)، منع المنتهي، وتنبيهات النواقص.</p></div>
+<div class="card"><h3>الأصناف والبدائل</h3><p>كتالوج أدوية مع استيراد وتصدير CSV، وبدائل بنفس المادة الفعالة مرتبة بالسعر.</p></div>
+<div class="card"><h3>المشتريات والموردين</h3><p>فواتير شراء وأرصدة الموردين.</p></div>
+<div class="card"><h3>العملاء والمرتجعات</h3><p>حسابات آجل وتحصيل، ومرتجعات برقم الفاتورة.</p></div>
+<div class="card"><h3>التقارير</h3><p>الأرباح والمصروفات والأكثر مبيعاً حسب الفترة، وجرد المخزون.</p></div>
+<div class="card"><h3>الأمان</h3><p>صلاحيات مدير وصيدلي، سجل مراجعة، ونسخ احتياطي واسترجاع.</p></div>
+<div class="card"><h3>التفاعلات الدوائية</h3><p>فاحص تفاعلات أولي (عينة محدودة حالياً).</p></div>
+</div></section>
+<section class="soon"><h2>قريباً</h2><ul><li>قاعدة أسعار الأدوية المصرية</li><li>ربط عدة فروع</li><li>التعاقدات والتأمين</li><li>فواتير شراء متعددة الأصناف</li><li>طباعة ملصقات الباركود</li><li>رسائل SMS وواتساب</li></ul></section>
+<section id="start"><h2>التشغيل</h2><div class="card"><p>1. ثبّت Node.js.<br>2. افتح مجلد البرنامج وشغّل: <code>npm install && npm start</code><br>3. أو افتح <code>src/index.html</code> في Chrome.<br>4. الدخول الافتراضي: admin / admin (غيّره فوراً).</p><p>النسخة الحالية أولية والأدوية الموجودة أمثلة فقط.</p></div></section>
+<footer>Pharmacy Pro</footer></body></html>
